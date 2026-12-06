@@ -13,7 +13,7 @@
 <style>
 :root{
   --rosa:#E8B4B8; --rosa-claro:#F4D9DB; --rosa-hondo:#C27F86;
-  --crema:#F5EDE6; --blanco:#FFFFFF; --oro:#C9A96A; --oro-hondo:#94733A;
+  --crema:#F5EDE6; --blanco:#FFFFFF; --oro:#C9A96A; --oro-hondo:#86662F;
   --choco:#4A3228; --choco-2:#5E4236; --tinta:#3A261E;
   --serif:"Playfair Display", Georgia, serif;
   --script:"Allura", cursive;
@@ -42,7 +42,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;text-wrap:bal
 .btn:active{scale:.97}
 .btn svg{width:18px;height:18px;flex:none}
 .btn--ghost{background:transparent;color:var(--choco);box-shadow:inset 0 0 0 1px var(--choco)}
-@media (hover:hover){.btn:hover{background:var(--rosa-hondo)} .btn--ghost:hover{background:var(--choco);color:var(--crema)}}
+@media (hover:hover){.btn:hover{background:var(--rosa);color:var(--tinta)} .btn--ghost:hover{background:var(--choco);color:var(--crema)}}
 
 /* ---------- Carga ---------- */
 .loader{position:fixed;inset:0;z-index:300;background:var(--crema);display:grid;place-items:center;transition:clip-path .8s var(--ease);clip-path:inset(0 0 0 0)}
@@ -670,7 +670,6 @@ body.con-barra .wa{opacity:0;translate:0 20px;pointer-events:none}
 <!-- MI LISTA -->
 <section class="visita" id="visita" aria-labelledby="t-visita">
   <div class="visita__intro r">
-    <span class="caps">Tu visita</span>
     <h2 id="t-visita">Tu lista se escribe sola.</h2>
     <span class="script">y nos llega lista</span>
     <p>Lo que añadas en las habitaciones aparece en tu carnet. Dinos cuándo te queda bien y envíalo: te respondemos por WhatsApp con la hora.</p>
@@ -734,7 +733,6 @@ body.con-barra .wa{opacity:0;translate:0 20px;pointer-events:none}
     <div><img src="img/rosa-oro.webp" alt="" width="232" height="295"><p>Casa Rosé<br>Beauty</p><span class="caps">Uñas · Cejas · Pestañas · Masajes · Cabello</span></div>
   </div>
   <div class="r">
-    <span class="caps k">Visítanos</span>
     <h2 id="t-vis">La puerta de tu casa.</h2>
     <ul class="datos">
       <li><span class="caps">Dirección</span><span>Manizales · dirección en camino</span></li>
